@@ -1,0 +1,274 @@
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <title>Історія Відкритів:Пастер,Кох,Мечников</title>
+  <link rel="website icon" type="png" href="Images/images (1).png">
+  <style>
+    body {
+      background-color: #171718;
+      color: white;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+
+    .menu-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 100vh;
+      width: 70px; 
+      background-color: #222225;
+      overflow: hidden;
+      transition: width 0.5s;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-top: 10px;
+      z-index: 1000;
+    }
+
+ 
+    .menu-bar:hover {
+      width: 250px; 
+    }
+
+    .menuImg {
+      width: 40px;
+      height: 40px;
+      margin-bottom: 20px;
+    }
+
+    nav {
+      width: 100%;
+    }
+
+    nav p {
+      margin: 10px 0;
+      padding: 10px 20px;
+      white-space: nowrap;
+      opacity: 0;
+      transform: translateX(-10px);
+      transition: opacity 0.3s ease, transform 0.3s ease;
+      cursor: pointer;
+    }
+
+
+    .menu-bar:hover nav p {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    nav p:hover {
+      background-color: #333337;
+    }
+
+    .menu {
+      font-size: 16px;
+      color: #888890;
+      margin-bottom: 10px;
+      opacity: 0;
+      transform: translateX(-10px);
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+
+    .menu-bar:hover .menu {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+ 
+    .center {
+      margin-left: 80px; 
+      padding: 20px;
+      transition: margin-left 0.5s;
+    }
+
+    .menu-bar:hover ~ .center {
+      margin-left: 260px; 
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .osobeni a {
+      color: #1D1313;
+      text-decoration: none;
+    }
+
+    .button {
+        padding: 20px;
+        background-color: #222225;
+        position: relative;
+        left: 380px;
+        top: 10px;
+        color: white;
+        text-decoration: none;
+        border-radius: 15px;
+    }
+
+        .button2 {
+        padding: 20px;
+        background-color: #222225;
+        position: relative;
+        left: 660px;
+        top: 10px;
+        color: white;
+        text-decoration: none;
+        border-radius: 15px;
+    }
+
+    .img1 , .img2 , .img3 {
+        width: 300px;
+        height: 200px;
+        border-radius: 12px;
+    }
+
+    .img1 {
+        height: 300px;
+        width: 250px;
+        position: relative;
+        left: 150px;
+        top: 20px;
+    }
+
+    .name1 {
+        background-color: #222225;
+        height: 300px;
+        width: 250px;
+        position: absolute;
+        border-radius: 12px;
+        left: 250px;
+        top: 40px;
+        text-align: center;
+        opacity: 0;
+    }
+
+    .name1:hover {
+        opacity: 0.5;
+        transition:  2s;
+    }
+
+    .name1 p {
+        padding-top: 130px;
+        font-size: 25px;
+        color: white;
+    }
+
+    .name2 {
+        background-color: #222225;
+        height: 300px;
+        width: 250px;
+        position: absolute;
+        border-radius: 12px;
+        left: 705px;
+        top: 40px;
+        text-align: center;
+        opacity: 0;
+    }
+
+    .name2:hover {
+        opacity: 0.5;
+        transition:  2s;
+    }
+
+    .name2 p {
+        padding-top: 130px;
+        font-size: 25px;
+        color: white;
+    }
+
+    .name3 {
+        background-color: #222225;
+        height: 300px;
+        width: 250px;
+        position: absolute;
+        border-radius: 12px;
+        left: 1209px;
+        top: 40px;
+        text-align: center;
+        opacity: 0;
+    }
+
+    .name3:hover {
+        opacity: 0.5;
+        transition:  2s;
+    }
+
+    .name3 p {
+        padding-top: 130px;
+        font-size: 25px;
+        color: white;
+    }
+
+
+    .img2 {
+        position: relative;
+        left: 350px;
+        height: 300px;
+        width: 250px;
+        top: 20px;
+    }
+
+    .img3 {
+        height: 300px;
+        width: 250px;
+        position: relative;
+        left: 600px;
+        top: 20px;
+    }
+  </style>
+  </head>
+<body>
+    <div class="menu-bar">
+        <p class="menu">Menu</p>
+       
+        <nav>
+            <p>Розділи:</p>
+            <p><a href="Index4_1.html">Левенгук і перші мікроскопи</a></p>
+            <p class="osobeni"><a href="index4_2.html">Пастер, Кох, Мечников</a></p>
+        </nav>
+    </div>
+    <section class="center">
+        <img class="img1" src="Images/Robert_Koch_BeW.jpg">
+        <div class="name1">
+            <p>Роберт Кох</p>
+        </div>
+        <img class="img2" src="Images/Louis_Pasteur.jpg">
+        <div class="name2">
+            <p>Луї Пастер</p>
+        </div>
+        <img class="img3" src="Images/Elie_Metchnikoff_-_Between_ca._1910_and_ca._1915_-_LOC.jpg">
+        <div class="name3">
+            <p>Ілля Мечников</p>
+        </div>
+    <h1>Пастер, Кох, Мечников</h1>
+    <p>Луї Пастер (1822–1895) — французький хімік і біолог.
+Довів, що мікроби є причиною бродіння та хвороб.
+Запропонував пастеризацію — метод знезараження продуктів.
+Розробив перші вакцини (проти сказу та сибірки).
+Показав, що мікроорганізми не виникають самі по собі, а лише від інших мікробів.
+Його відкриття стали основою профілактичної медицини.</p><br/>
+<p>Роберт Кох (1843–1910) — німецький лікар, лауреат Нобелівської премії.
+Відкрив збудників туберкульозу, сибірки та холери.
+Розробив методи вирощування бактерій у лабораторії (чисті культури).
+Сформулював «постулати Коха» — правила, які доводять, що певний мікроб викликає конкретну хворобу.
+Його дослідження допомогли зрозуміти механізм інфекційних хвороб і розробити методи боротьби з ними.</p><br/>
+<p>Ілля Ілліч Мечников (1845–1916) — видатний український та російський біолог, лауреат Нобелівської премії.
+У 1882 році він відкрив явище фагоцитозу — здатність клітин поглинати та знищувати мікробів.
+Пояснив, як працює природний імунітет: організм може самостійно захищатися від інфекцій.
+Досліджував роль корисних бактерій у кишківнику та довів, що вони важливі для здоров’я людини.
+Засновник наукової імунології та один із творців Пастерівського інституту в Парижі.
+Завдяки Мечникову медицина отримала новий напрям — вивчення імунітету, що стало основою для сучасних вакцин і засобів боротьби з інфекціями.</p>
+</section>
+<section class="buttons">
+    <a class="button" href="index4.html">Левенгук і перші мікроскопи</a>
+    <a class="button2" href="index4_2.html">Розділ</a>
+        </body>
+    </html>

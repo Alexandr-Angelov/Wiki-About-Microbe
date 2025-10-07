@@ -1,0 +1,143 @@
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <title>Сайт про мікробів</title>
+  <link rel="website icon" type="png" href="Images/images (1).png">
+  <style>
+    body {
+      background-color: #171718;
+      color: white;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+
+    .menu-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 100vh;
+      width: 70px; 
+      background-color: #222225;
+      overflow: hidden;
+      transition: width 0.5s;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-top: 10px;
+      z-index: 1000;
+    }
+
+ 
+    .menu-bar:hover {
+      width: 250px; 
+    }
+
+    .menuImg {
+      width: 40px;
+      height: 40px;
+      margin-bottom: 20px;
+    }
+
+    nav {
+      width: 100%;
+    }
+
+    nav p {
+      margin: 10px 0;
+      padding: 10px 20px;
+      white-space: nowrap;
+      opacity: 0;
+      transform: translateX(-10px);
+      transition: opacity 0.3s ease, transform 0.3s ease;
+      cursor: pointer;
+    }
+
+
+    .menu-bar:hover nav p {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    nav p:hover {
+      background-color: #333337;
+    }
+
+    .menu {
+      font-size: 16px;
+      color: #888890;
+      margin-bottom: 10px;
+      opacity: 0;
+      transform: translateX(-10px);
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+
+    .menu-bar:hover .menu {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+ 
+    .center {
+      margin-left: 80px; 
+      padding: 20px;
+      transition: margin-left 0.5s;
+    }
+
+    .menu-bar:hover ~ .center {
+      margin-left: 260px; 
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .osobeni a {
+      color: #1D1313;
+      text-decoration: none;
+    }
+
+    .video1 {
+        position: relative;
+        left: 100px;
+    }
+
+    .video2 {
+        position: relative;
+        left: 125px;
+    }
+
+    .video3 {
+        position: relative;
+        left: 100px;
+    }
+
+  </style>
+  </head>
+<body>
+    <div class="menu-bar">
+        <p class="menu">Menu</p>
+       
+        <nav>
+            <p>Розділи:</p>
+            <p><a href="Index1.html">Світ Мікробів</a></p>
+            <p><a href="index2.html">Корисні Мікроби</a></p>
+            <p><a href="index3.html">Шкідливі мікроби</a></p>
+            <p><a href="index4.html">Історія Відкритів</a></p>
+            <p class="osobeni"><a href="index5.html">Відео</a></p>
+            <p><a href="index6.html">Вікторина</a></p>
+        </nav>
+    </div>
+    <section class="videos">
+        <h1>Відео про мікробів/бактерій/віруси</h1>
+        <iframe class="video1" width="700" height="350" src="https://www.youtube.com/embed/-lq-_SwOEKU" title="Хто такі бактерії та чим особливі віруси" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe class="video2" width="700" height="350" src="https://www.youtube.com/embed/N-eyEZ1S5Nk" title="Бактерії #1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></br>
+        <iframe class="video3" width="700" height="350" src="https://www.youtube.com/embed/5ouKsj9ndGg" title="Віруси – неклітинні форми життя #1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </section>
+        </body>
+    </html>

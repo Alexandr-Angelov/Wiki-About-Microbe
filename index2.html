@@ -1,0 +1,167 @@
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <title>Корисні мікроби</title>
+  <link rel="website icon" type="png" href="Images/images (1).png">
+  <style>
+    body {
+      background-color: #171718;
+      color: white;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+
+    .menu-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 100vh;
+      width: 70px; 
+      background-color: #222225;
+      overflow: hidden;
+      transition: width 0.5s;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-top: 10px;
+      z-index: 1000;
+    }
+
+ 
+    .menu-bar:hover {
+      width: 250px; 
+    }
+
+    .menuImg {
+      width: 40px;
+      height: 40px;
+      margin-bottom: 20px;
+    }
+
+    nav {
+      width: 100%;
+    }
+
+    nav p {
+      margin: 10px 0;
+      padding: 10px 20px;
+      white-space: nowrap;
+      opacity: 0;
+      transform: translateX(-10px);
+      transition: opacity 0.3s ease, transform 0.3s ease;
+      cursor: pointer;
+    }
+
+
+    .menu-bar:hover nav p {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    nav p:hover {
+      background-color: #333337;
+    }
+
+    .menu {
+      font-size: 16px;
+      color: #888890;
+      margin-bottom: 10px;
+      opacity: 0;
+      transform: translateX(-10px);
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+
+    .menu-bar:hover .menu {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+ 
+    .center {
+      margin-left: 80px; 
+      padding: 20px;
+      transition: margin-left 0.5s;
+    }
+
+    .menu-bar:hover ~ .center {
+      margin-left: 260px; 
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .osobeni a {
+      color: #1D1313;
+      text-decoration: none;
+    }
+
+    .button {
+        padding: 20px;
+        background-color: #222225;
+        position: relative;
+        left: 380px;
+        top: 10px;
+        color: white;
+        text-decoration: none;
+        border-radius: 15px;
+    }
+
+        .button2 {
+        padding: 20px;
+        background-color: #222225;
+        position: relative;
+        left: 660px;
+        top: 10px;
+        color: white;
+        text-decoration: none;
+        border-radius: 15px;
+    }
+
+        .button3 {
+        padding: 20px;
+        background-color: #222225;
+        position: relative;
+        left: 940px;
+        top: 10px;
+        color: white;
+        text-decoration: none;
+        border-radius: 15px;
+    }
+  </style>
+  </head>
+<body>
+    <div class="menu-bar">
+        <p class="menu">Menu</p>
+       
+        <nav>
+            <p>Розділи:</p>
+            <p><a href="Index1.html">Світ Мікробів</a></p>
+            <p class="osobeni"><a href="index2.html">Корисні Мікроби</a></p>
+            <p><a href="index3.html">Шкідливі мікроби</a></p>
+            <p><a href="index4.html">Історія Відкритів</a></p>
+            <p><a href="index5.html">Відео</a></p>
+            <p><a href="index6.html">Вікторина</a></p>
+        </nav>
+    </div>
+    <section class="center">
+    <h1>Корисні мікроби</h1>
+    <p>
+На цьому сайті розповідаеться про мікробів та бактерій та інші . Це така міні вікіпедія про них .
+Тут ви дізнаетесь про мікробіологію та ще:
+корисних мікроорганізмів, які допомагають людині та природі;
+небезпечні мікроби й віруси, що можуть викликати хвороби;
+історію наукових відкриттів у світі мікробіології.</p>
+</section>
+<section class="buttons">
+    <a class="button" href="index2_1.html">У медицинні</a>
+    <a class="button2" href="index2_2.html">У природі</a>
+    <a class="button3" href="index2_3.html">В тілі людини</a>
+        </body>
+    </html>
